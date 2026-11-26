@@ -10,6 +10,12 @@ PortaSplit is an open-source, native iOS 27 Liquid Glass app for local Wi-Fi con
 |---|---|---|
 | <img src="assets/screenshot-control-dark.png" alt="PortaSplit Control tab in Dark Mode showing 21.5 degree temperature dial and mode chips" width="260"> | <img src="assets/screenshot-telemetry-dark.png" alt="PortaSplit Telemetry tab showing live watts, Swift Charts power trend, and coil temperatures" width="260"> | <img src="assets/screenshot-control-light.png" alt="PortaSplit Control tab in Light Mode" width="260"> |
 
+### Widgets
+
+| Home Screen (Small) | Home Screen (Medium) | Lock Screen (Inline, Circular & Rectangular) |
+|---|---|---|
+| <img src="assets/screenshot-widget-small.png" alt="PortaSplit Small Home Screen widget showing 21.5 degree target temperature, indoor and outdoor sensors, wattage, and quick controls" width="175"> | <img src="assets/screenshot-widget-medium.png" alt="PortaSplit Medium Home Screen widget showing temperature controls, Cool/Heat/Dry/Fan mode buttons, and iECO indicator" width="335"> | <img src="assets/screenshot-widget-lockscreen.png" alt="PortaSplit Lock Screen Inline, Circular gauge, and Rectangular widgets" width="215"> |
+
 ## Quickstart
 
 **Prerequisites:** macOS 26+ with Xcode 27.2+ (Swift 6.0+ and iOS 27 SDK), an Apple Developer Team ID for physical iPhone builds (simulator builds and tests run unsigned), and `xcodegen` (only needed if editing `project.yml`).
@@ -45,7 +51,7 @@ cp Config/Signing.local.xcconfig.example Config/Signing.local.xcconfig
 - **One-Time Cloud Key Exchange or Offline Manual Pairing:** Optionally signs in once to MSmartHome Cloud to retrieve the local V3 `token` and `key` (verified directly against the unit over LAN, never storing your password), or accepts raw 128-hex `token` and 64-hex `key` values offline.
 - **270-Degree Temperature Dial & Hardware Capabilities:** Set target temperature in `0.5°C` steps, switch operational modes (`Cool`, `Heat`, `Dry`, `Fan`, `Auto`), set preset or `1–100%` custom fan speeds, and toggle `iECO`, `Outdoor Mute`, `Boost`, `ECO`, `Sleep`, `8°C Protect`, `Swing`, `Power Cap`, `Unit Display`, `Unit Beep`, and `Self-Clean` based on capabilities reported by the unit.
 - **Live Inverter & Thermal Telemetry:** Displays real-time wattage (Binary or BCD decoding), session/lifetime kWh, Swift Charts power history, indoor/outdoor ambient temperatures, coil sensors (`T2`/`T3`), discharge pipe temperature, compressor frequency (actual vs. target Hz), voltage/current, fan RPMs, condensate pump state, and defrost status.
-- **Home Screen Widgets & Control Center:** Includes `PortaSplitHomeWidget` (Small, Medium, and Lock Screen circular/rectangular), `PortaSplitPowerControl` for Control Center, and App Intents (`TogglePortaSplitPowerIntent`, `AdjustPortaSplitTemperatureIntent`, `SetPortaSplitModeIntent`).
+- **Home Screen Widgets & Control Center:** Includes `PortaSplitHomeWidget` (Small, Medium, and Lock Screen circular/rectangular/inline), `PortaSplitPowerControl` for Control Center, and App Intents (`TogglePortaSplitPowerIntent`, `AdjustPortaSplitTemperatureIntent`, `SetPortaSplitModeIntent`).
 - **Offline Demo Mode:** Preview the full UI, dial, telemetry charts, and widgets without connecting to a physical unit.
 
 ## Repository Layout

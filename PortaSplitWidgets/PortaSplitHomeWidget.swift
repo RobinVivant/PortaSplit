@@ -294,12 +294,13 @@ struct PortaSplitWidgetView: View {
                     .buttonStyle(.bordered)
 
                     Button(intent: TogglePowerIntent()) {
-                        Label(snapshot.powerOn ? "On" : "Off", systemImage: "power")
+                        Image(systemName: "power")
                             .font(.caption.weight(.bold))
                             .frame(maxWidth: .infinity, minHeight: 30)
                     }
                     .buttonStyle(.borderedProminent)
                     .tint(snapshot.powerOn ? accentColor : .secondary.opacity(0.45))
+                    .accessibilityLabel(snapshot.powerOn ? "Turn Off" : "Turn On")
 
                     Button(intent: AdjustTemperatureIntent(delta: 0.5)) {
                         Image(systemName: "plus")
