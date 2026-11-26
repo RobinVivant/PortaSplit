@@ -1,0 +1,711 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04D650386276C5511E5F8E45 /* MideaCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAB8A00DB65CD3D52A32244A /* MideaCrypto.swift */; };
+		0EA67948E662AA2A88035960 /* PortaSplitHomeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 419F57354B3EC9C0BAFBE3D9 /* PortaSplitHomeWidget.swift */; };
+		0F0D8641240C4723756A1353 /* MideaDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A15504A9FBE8083EB22D954 /* MideaDiscovery.swift */; };
+		24378ACE53570BCE1827CB03 /* ControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5AF9504472750EB4F023178 /* ControlView.swift */; };
+		2A973BF53EAEBC0F1E65EAB7 /* PortaSplitIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60AA9CACD056CDA83533E997 /* PortaSplitIntents.swift */; };
+		315C4E35959B1692ED2024B6 /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3D67A95052BB9D984E82B48 /* SetupView.swift */; };
+		31F617A2AE07C2B5BCFE0D2B /* PortaSplitStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A71C64E5FE84AF6249A4473 /* PortaSplitStore.swift */; };
+		38A76F6A267E4A2B220C32EC /* MideaCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAB8A00DB65CD3D52A32244A /* MideaCrypto.swift */; };
+		397BC5CE7A12FB4D5947C021 /* DeviceConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C18D8140EE3928EA8E40F97 /* DeviceConfig.swift */; };
+		3DD40E8DE723B8FE7F200048 /* MideaLANConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23276F69FC14A7EE2AAC01A5 /* MideaLANConnection.swift */; };
+		4BC97D606E9E03496E12BAAC /* PortaSplitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 903F4455D08514691951D01D /* PortaSplitApp.swift */; };
+		53F49756AA479CDC1E0E67DD /* PortaSplitIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60AA9CACD056CDA83533E997 /* PortaSplitIntents.swift */; };
+		59FA589DD38FF2A4DC193934 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7A080EF504E2B5C588142ACA /* Assets.xcassets */; };
+		5A4CBB7B178CB01704329695 /* PortaSplitPowerControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = E80B84B0477CFE9A65CD6984 /* PortaSplitPowerControl.swift */; };
+		613D853BC52C019D305A933C /* PortaSplitState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C66AFA6B38C89B5542BA9DF1 /* PortaSplitState.swift */; };
+		616533059A426269C38F64F0 /* MideaACProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B6102A4F45D9C13FC1DA919 /* MideaACProtocol.swift */; };
+		6927E6DB2A9C8D683B7A39C6 /* PortaSplitWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 855243F379267BDE3915DDFC /* PortaSplitWidgetBundle.swift */; };
+		87B4121696575C5D7726C576 /* MideaACProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B6102A4F45D9C13FC1DA919 /* MideaACProtocol.swift */; };
+		9B399511417B63D8224EF21C /* AmbientBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60B9454121CEBD952B01D55C /* AmbientBackgroundView.swift */; };
+		A3E3DFD3CF6B3EFBBF26C03D /* PortaSplitWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 053B82223ECA75FC1CDBD7EF /* PortaSplitWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B09C4FB29B6B086B848D8EE2 /* MideaLANConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23276F69FC14A7EE2AAC01A5 /* MideaLANConnection.swift */; };
+		B0F0A8BE983770300331BECD /* DeviceConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C18D8140EE3928EA8E40F97 /* DeviceConfig.swift */; };
+		BFCE32B169D260AC2D88528F /* PortaSplitWidgetClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 591B93B933D5C883BA7E368C /* PortaSplitWidgetClient.swift */; };
+		D1B07CF1C4C882FC655706CC /* MideaDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A15504A9FBE8083EB22D954 /* MideaDiscovery.swift */; };
+		D67E65BE06E451EC3750ED01 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAA22418630707D475B7013 /* SettingsView.swift */; };
+		D800A3A5DB250EF05CDFBF37 /* PortaSplitState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C66AFA6B38C89B5542BA9DF1 /* PortaSplitState.swift */; };
+		DF5E60D520D23B1B4EC2C03E /* TemperatureDialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C68716335930A8652A7B0E1 /* TemperatureDialView.swift */; };
+		E0EE41013D5F80041E1FCFC8 /* TelemetryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E6F00047C6FD681463543F6 /* TelemetryView.swift */; };
+		E460C2391808CB08B96BA697 /* PortaSplitWidgetClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 591B93B933D5C883BA7E368C /* PortaSplitWidgetClient.swift */; };
+		F1D5B405A9C8F17874C263F3 /* MideaProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94D74400025200C33C5F2AFA /* MideaProtocolTests.swift */; };
+		F5128DDC31701BFD2FADBD42 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B5B8A175892E232BD7E1432 /* RootTabView.swift */; };
+		FED68B9FB2105A8E0A0E7B57 /* MideaCloudClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6D582312956D4F8951ADF43 /* MideaCloudClient.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		82BDA3C18CE3691D6380504A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 420EF74A4A7C23E4AD03A51C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FE7FF65ED46F1BBB53759CBA;
+			remoteInfo = PortaSplit;
+		};
+		B8E6B7FE16B852837E42E42B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 420EF74A4A7C23E4AD03A51C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 585FB9767D5F2332A24BAD0B;
+			remoteInfo = PortaSplitWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B9CABC8AC82B646D4BC872E0 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A3E3DFD3CF6B3EFBBF26C03D /* PortaSplitWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		053B82223ECA75FC1CDBD7EF /* PortaSplitWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PortaSplitWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A15504A9FBE8083EB22D954 /* MideaDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MideaDiscovery.swift; sourceTree = "<group>"; };
+		0C18D8140EE3928EA8E40F97 /* DeviceConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceConfig.swift; sourceTree = "<group>"; };
+		1B6102A4F45D9C13FC1DA919 /* MideaACProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MideaACProtocol.swift; sourceTree = "<group>"; };
+		23276F69FC14A7EE2AAC01A5 /* MideaLANConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MideaLANConnection.swift; sourceTree = "<group>"; };
+		29E36BBA971843F250209057 /* PortaSplit.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PortaSplit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		33CFBF1F5E121099FD6D79B1 /* PortaSplitTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PortaSplitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		419F57354B3EC9C0BAFBE3D9 /* PortaSplitHomeWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortaSplitHomeWidget.swift; sourceTree = "<group>"; };
+		591B93B933D5C883BA7E368C /* PortaSplitWidgetClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortaSplitWidgetClient.swift; sourceTree = "<group>"; };
+		5C68716335930A8652A7B0E1 /* TemperatureDialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemperatureDialView.swift; sourceTree = "<group>"; };
+		60AA9CACD056CDA83533E997 /* PortaSplitIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortaSplitIntents.swift; sourceTree = "<group>"; };
+		60B9454121CEBD952B01D55C /* AmbientBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmbientBackgroundView.swift; sourceTree = "<group>"; };
+		6A71C64E5FE84AF6249A4473 /* PortaSplitStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortaSplitStore.swift; sourceTree = "<group>"; };
+		6B5B8A175892E232BD7E1432 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		6E6F00047C6FD681463543F6 /* TelemetryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryView.swift; sourceTree = "<group>"; };
+		7A080EF504E2B5C588142ACA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7EAA22418630707D475B7013 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		855243F379267BDE3915DDFC /* PortaSplitWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortaSplitWidgetBundle.swift; sourceTree = "<group>"; };
+		903F4455D08514691951D01D /* PortaSplitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortaSplitApp.swift; sourceTree = "<group>"; };
+		94D74400025200C33C5F2AFA /* MideaProtocolTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MideaProtocolTests.swift; sourceTree = "<group>"; };
+		B6D582312956D4F8951ADF43 /* MideaCloudClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MideaCloudClient.swift; sourceTree = "<group>"; };
+		BAB8A00DB65CD3D52A32244A /* MideaCrypto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MideaCrypto.swift; sourceTree = "<group>"; };
+		C29EC699CFBC2377D1C2E878 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		C3D67A95052BB9D984E82B48 /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		C66AFA6B38C89B5542BA9DF1 /* PortaSplitState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortaSplitState.swift; sourceTree = "<group>"; };
+		D5AF9504472750EB4F023178 /* ControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlView.swift; sourceTree = "<group>"; };
+		E80B84B0477CFE9A65CD6984 /* PortaSplitPowerControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortaSplitPowerControl.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0135A653160D38E338C15151 = {
+			isa = PBXGroup;
+			children = (
+				1A9916F0292C8F6087A85C2F /* Config */,
+				A76E9A85CAF02F40E8835BA9 /* PortaSplit */,
+				6FEA7BA658BEE8C7FC3CA284 /* PortaSplitTests */,
+				279E4C1C759673B0D782D7DF /* PortaSplitWidgets */,
+				5DF4E837ECB6AF04D12867AD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		194935087228F1B1546ABA31 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				60B9454121CEBD952B01D55C /* AmbientBackgroundView.swift */,
+				D5AF9504472750EB4F023178 /* ControlView.swift */,
+				6B5B8A175892E232BD7E1432 /* RootTabView.swift */,
+				7EAA22418630707D475B7013 /* SettingsView.swift */,
+				C3D67A95052BB9D984E82B48 /* SetupView.swift */,
+				6E6F00047C6FD681463543F6 /* TelemetryView.swift */,
+				5C68716335930A8652A7B0E1 /* TemperatureDialView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1A9916F0292C8F6087A85C2F /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				C29EC699CFBC2377D1C2E878 /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		279E4C1C759673B0D782D7DF /* PortaSplitWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				419F57354B3EC9C0BAFBE3D9 /* PortaSplitHomeWidget.swift */,
+				E80B84B0477CFE9A65CD6984 /* PortaSplitPowerControl.swift */,
+				855243F379267BDE3915DDFC /* PortaSplitWidgetBundle.swift */,
+			);
+			path = PortaSplitWidgets;
+			sourceTree = "<group>";
+		};
+		39E4FD0CE4BF670E269C2BA2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0C18D8140EE3928EA8E40F97 /* DeviceConfig.swift */,
+				C66AFA6B38C89B5542BA9DF1 /* PortaSplitState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5DF4E837ECB6AF04D12867AD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				29E36BBA971843F250209057 /* PortaSplit.app */,
+				33CFBF1F5E121099FD6D79B1 /* PortaSplitTests.xctest */,
+				053B82223ECA75FC1CDBD7EF /* PortaSplitWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		65296EF7BDBEFB1D209E4916 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6A71C64E5FE84AF6249A4473 /* PortaSplitStore.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		6FEA7BA658BEE8C7FC3CA284 /* PortaSplitTests */ = {
+			isa = PBXGroup;
+			children = (
+				94D74400025200C33C5F2AFA /* MideaProtocolTests.swift */,
+			);
+			path = PortaSplitTests;
+			sourceTree = "<group>";
+		};
+		A030473F9067F1D362561940 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				60AA9CACD056CDA83533E997 /* PortaSplitIntents.swift */,
+				591B93B933D5C883BA7E368C /* PortaSplitWidgetClient.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A76E9A85CAF02F40E8835BA9 /* PortaSplit */ = {
+			isa = PBXGroup;
+			children = (
+				C1F1228B9F11E85BBC4B449C /* App */,
+				39E4FD0CE4BF670E269C2BA2 /* Models */,
+				AB0BA0023AB03EAD847BAEAE /* Protocol */,
+				EE7B0219BC022618832AB116 /* Resources */,
+				A030473F9067F1D362561940 /* Shared */,
+				65296EF7BDBEFB1D209E4916 /* ViewModels */,
+				194935087228F1B1546ABA31 /* Views */,
+			);
+			path = PortaSplit;
+			sourceTree = "<group>";
+		};
+		AB0BA0023AB03EAD847BAEAE /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				1B6102A4F45D9C13FC1DA919 /* MideaACProtocol.swift */,
+				B6D582312956D4F8951ADF43 /* MideaCloudClient.swift */,
+				BAB8A00DB65CD3D52A32244A /* MideaCrypto.swift */,
+				0A15504A9FBE8083EB22D954 /* MideaDiscovery.swift */,
+				23276F69FC14A7EE2AAC01A5 /* MideaLANConnection.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		C1F1228B9F11E85BBC4B449C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				903F4455D08514691951D01D /* PortaSplitApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		EE7B0219BC022618832AB116 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7A080EF504E2B5C588142ACA /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		585FB9767D5F2332A24BAD0B /* PortaSplitWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C835C81E3E3EF3F0CAAD93F2 /* Build configuration list for PBXNativeTarget "PortaSplitWidgets" */;
+			buildPhases = (
+				6A9BCFAEE5D6D97DB1F163BD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PortaSplitWidgets;
+			packageProductDependencies = (
+			);
+			productName = PortaSplitWidgets;
+			productReference = 053B82223ECA75FC1CDBD7EF /* PortaSplitWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FA49A07891D9901FB7D8BF94 /* PortaSplitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4BB24E837ABDB7F3303CA116 /* Build configuration list for PBXNativeTarget "PortaSplitTests" */;
+			buildPhases = (
+				6B9D85BA99C70A7386388735 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CBAB8F9B826BB526E924303C /* PBXTargetDependency */,
+			);
+			name = PortaSplitTests;
+			packageProductDependencies = (
+			);
+			productName = PortaSplitTests;
+			productReference = 33CFBF1F5E121099FD6D79B1 /* PortaSplitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FE7FF65ED46F1BBB53759CBA /* PortaSplit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 28FE1DA0118CBB3452156F42 /* Build configuration list for PBXNativeTarget "PortaSplit" */;
+			buildPhases = (
+				1E89BE187026F59B61665B4F /* Sources */,
+				FD220B4EB290087B76598191 /* Resources */,
+				B9CABC8AC82B646D4BC872E0 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1AEAD97EE50ED6AFEB93D995 /* PBXTargetDependency */,
+			);
+			name = PortaSplit;
+			packageProductDependencies = (
+			);
+			productName = PortaSplit;
+			productReference = 29E36BBA971843F250209057 /* PortaSplit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		420EF74A4A7C23E4AD03A51C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					585FB9767D5F2332A24BAD0B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					FA49A07891D9901FB7D8BF94 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					FE7FF65ED46F1BBB53759CBA = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 22BA8B0BEFAFB961BA159A0A /* Build configuration list for PBXProject "PortaSplit" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0135A653160D38E338C15151;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5DF4E837ECB6AF04D12867AD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE7FF65ED46F1BBB53759CBA /* PortaSplit */,
+				585FB9767D5F2332A24BAD0B /* PortaSplitWidgets */,
+				FA49A07891D9901FB7D8BF94 /* PortaSplitTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FD220B4EB290087B76598191 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59FA589DD38FF2A4DC193934 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1E89BE187026F59B61665B4F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B399511417B63D8224EF21C /* AmbientBackgroundView.swift in Sources */,
+				24378ACE53570BCE1827CB03 /* ControlView.swift in Sources */,
+				B0F0A8BE983770300331BECD /* DeviceConfig.swift in Sources */,
+				616533059A426269C38F64F0 /* MideaACProtocol.swift in Sources */,
+				FED68B9FB2105A8E0A0E7B57 /* MideaCloudClient.swift in Sources */,
+				04D650386276C5511E5F8E45 /* MideaCrypto.swift in Sources */,
+				0F0D8641240C4723756A1353 /* MideaDiscovery.swift in Sources */,
+				3DD40E8DE723B8FE7F200048 /* MideaLANConnection.swift in Sources */,
+				4BC97D606E9E03496E12BAAC /* PortaSplitApp.swift in Sources */,
+				2A973BF53EAEBC0F1E65EAB7 /* PortaSplitIntents.swift in Sources */,
+				D800A3A5DB250EF05CDFBF37 /* PortaSplitState.swift in Sources */,
+				31F617A2AE07C2B5BCFE0D2B /* PortaSplitStore.swift in Sources */,
+				E460C2391808CB08B96BA697 /* PortaSplitWidgetClient.swift in Sources */,
+				F5128DDC31701BFD2FADBD42 /* RootTabView.swift in Sources */,
+				D67E65BE06E451EC3750ED01 /* SettingsView.swift in Sources */,
+				315C4E35959B1692ED2024B6 /* SetupView.swift in Sources */,
+				E0EE41013D5F80041E1FCFC8 /* TelemetryView.swift in Sources */,
+				DF5E60D520D23B1B4EC2C03E /* TemperatureDialView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A9BCFAEE5D6D97DB1F163BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				397BC5CE7A12FB4D5947C021 /* DeviceConfig.swift in Sources */,
+				87B4121696575C5D7726C576 /* MideaACProtocol.swift in Sources */,
+				38A76F6A267E4A2B220C32EC /* MideaCrypto.swift in Sources */,
+				D1B07CF1C4C882FC655706CC /* MideaDiscovery.swift in Sources */,
+				B09C4FB29B6B086B848D8EE2 /* MideaLANConnection.swift in Sources */,
+				0EA67948E662AA2A88035960 /* PortaSplitHomeWidget.swift in Sources */,
+				53F49756AA479CDC1E0E67DD /* PortaSplitIntents.swift in Sources */,
+				5A4CBB7B178CB01704329695 /* PortaSplitPowerControl.swift in Sources */,
+				613D853BC52C019D305A933C /* PortaSplitState.swift in Sources */,
+				6927E6DB2A9C8D683B7A39C6 /* PortaSplitWidgetBundle.swift in Sources */,
+				BFCE32B169D260AC2D88528F /* PortaSplitWidgetClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6B9D85BA99C70A7386388735 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F1D5B405A9C8F17874C263F3 /* MideaProtocolTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1AEAD97EE50ED6AFEB93D995 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 585FB9767D5F2332A24BAD0B /* PortaSplitWidgets */;
+			targetProxy = B8E6B7FE16B852837E42E42B /* PBXContainerItemProxy */;
+		};
+		CBAB8F9B826BB526E924303C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FE7FF65ED46F1BBB53759CBA /* PortaSplit */;
+			targetProxy = 82BDA3C18CE3691D6380504A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0DE5E54254A3BF09CE3E344A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C29EC699CFBC2377D1C2E878 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		1520AE6365499A43DFC6E88D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.robinvivant.portasplit.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PortaSplit.app/PortaSplit";
+			};
+			name = Release;
+		};
+		4A73AB72541CC00FF76E8FDB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PortaSplitWidgets/PortaSplitWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = PortaSplitWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "PortaSplit Widgets";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.robinvivant.portasplit.widgets;
+				PRODUCT_NAME = PortaSplitWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5F0E9DECE8E5E0EA5952CA22 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C29EC699CFBC2377D1C2E878 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		754F14F191DFE01D054FE314 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PortaSplit/Resources/PortaSplit.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = PortaSplit/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PortaSplit;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.robinvivant.portasplit;
+				PRODUCT_NAME = PortaSplit;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8726A9BAA58CEE3618EF81D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.robinvivant.portasplit.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PortaSplit.app/PortaSplit";
+			};
+			name = Debug;
+		};
+		9E33010E3DF99FC241BDDB96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PortaSplit/Resources/PortaSplit.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = PortaSplit/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PortaSplit;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.robinvivant.portasplit;
+				PRODUCT_NAME = PortaSplit;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A5355C155457A097DE24D096 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PortaSplitWidgets/PortaSplitWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = PortaSplitWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "PortaSplit Widgets";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.robinvivant.portasplit.widgets;
+				PRODUCT_NAME = PortaSplitWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22BA8B0BEFAFB961BA159A0A /* Build configuration list for PBXProject "PortaSplit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0DE5E54254A3BF09CE3E344A /* Debug */,
+				5F0E9DECE8E5E0EA5952CA22 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		28FE1DA0118CBB3452156F42 /* Build configuration list for PBXNativeTarget "PortaSplit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				754F14F191DFE01D054FE314 /* Debug */,
+				9E33010E3DF99FC241BDDB96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4BB24E837ABDB7F3303CA116 /* Build configuration list for PBXNativeTarget "PortaSplitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8726A9BAA58CEE3618EF81D9 /* Debug */,
+				1520AE6365499A43DFC6E88D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C835C81E3E3EF3F0CAAD93F2 /* Build configuration list for PBXNativeTarget "PortaSplitWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A73AB72541CC00FF76E8FDB /* Debug */,
+				A5355C155457A097DE24D096 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 420EF74A4A7C23E4AD03A51C /* Project object */;
+}

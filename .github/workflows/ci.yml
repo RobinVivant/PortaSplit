@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  lint-and-scrub-check:
+    name: Project Integrity & Scrub Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate project.yml, plists, and team scrubbing
+        run: |
+          python3 -c '
+          import pathlib, plistlib, re
+
+          yml = pathlib.Path("project.yml").read_text(encoding="utf-8")
+          assert re.search(r"^name:\s*PortaSplit\b", yml, re.M), "Missing project name: PortaSplit"
+          for target in ("PortaSplit:", "PortaSplitWidgets:", "PortaSplitTests:"):
+              assert target in yml, f"Missing target {target} in project.yml"
+          assert not re.search(r"DEVELOPMENT_TEAM\s*:", yml), "Hardcoded DEVELOPMENT_TEAM found in project.yml"
+
+          for path in list(pathlib.Path(".").rglob("*.plist")) + list(pathlib.Path(".").rglob("*.entitlements")):
+              with path.open("rb") as f:
+                  plistlib.load(f)
+              print("Validated plist:", path)
+          '
+          if grep -rnE --exclude-dir=.git --exclude-dir=build "DEVELOPMENT_TEAM\s*[:=]\s*[\"']?[A-Z0-9]{10}|[0-9A-F]{8}-[0-9A-F]{16}|192\.168\.0\.72|robin\.vivant@(gmail|icloud)\.com" \
+            Config PortaSplit PortaSplit.xcodeproj PortaSplitTests PortaSplitWidgets project.yml README.md SECURITY.md CONTRIBUTING.md .github; then
+            echo "Found untracked team, device, IP, or personal identifiers!"
+            exit 1
+          fi

@@ -1,0 +1,102 @@
+name: PortaSplit
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+options:
+  bundleIdPrefix: com.robinvivant
+  deploymentTarget:
+    iOS: "27.0"
+  xcodeVersion: "27.0"
+  createIntermediateGroups: true
+  defaultConfig: Debug
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "2"
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "Apple Development"
+
+targets:
+  PortaSplit:
+    type: application
+    platform: iOS
+    sources:
+      - path: PortaSplit
+        excludes:
+          - "**/*.md"
+          - "**/*.entitlements"
+          - "**/Info.plist"
+    settings:
+      base:
+        INFOPLIST_FILE: PortaSplit/Resources/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.robinvivant.portasplit
+        PRODUCT_NAME: PortaSplit
+        INFOPLIST_KEY_CFBundleDisplayName: PortaSplit
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: PortaSplit/Resources/PortaSplit.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+    dependencies:
+      - target: PortaSplitWidgets
+        embed: true
+
+  PortaSplitWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: PortaSplitWidgets
+        excludes:
+          - "**/*.entitlements"
+          - "**/Info.plist"
+      - path: PortaSplit/Protocol/MideaCrypto.swift
+      - path: PortaSplit/Protocol/MideaDiscovery.swift
+      - path: PortaSplit/Protocol/MideaLANConnection.swift
+      - path: PortaSplit/Protocol/MideaACProtocol.swift
+      - path: PortaSplit/Models/DeviceConfig.swift
+      - path: PortaSplit/Models/PortaSplitState.swift
+      - path: PortaSplit/Shared
+    settings:
+      base:
+        INFOPLIST_FILE: PortaSplitWidgets/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.robinvivant.portasplit.widgets
+        PRODUCT_NAME: PortaSplitWidgets
+        INFOPLIST_KEY_CFBundleDisplayName: PortaSplit Widgets
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: PortaSplitWidgets/PortaSplitWidgets.entitlements
+        SKIP_INSTALL: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/Frameworks"
+          - "@executable_path/../../Frameworks"
+    dependencies: []
+
+  PortaSplitTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: PortaSplitTests
+    dependencies:
+      - target: PortaSplit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.robinvivant.portasplit.tests
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  PortaSplit:
+    build:
+      targets:
+        PortaSplit: all
+        PortaSplitWidgets: all
+        PortaSplitTests: [test]
+    test:
+      targets:
+        - PortaSplitTests
